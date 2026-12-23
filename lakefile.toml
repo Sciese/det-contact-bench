@@ -1,0 +1,12 @@
+name = "det-contact-bench"
+version = "0.1.0"
+defaultTargets = ["DetContactSpec", "oracle"]
+
+[[lean_lib]]
+name = "DetContactSpec"
+srcDir = "lean"
+
+[[lean_exe]]
+name = "oracle"
+root = "Oracle"
+srcDir = "lean"

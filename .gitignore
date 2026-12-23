@@ -1,0 +1,10 @@
+/target
+/.lake
+/lake-packages
+*.olean
+*.ilean
+*.c
+*.o
+.DS_Store
+/Cargo.lock
+/lake-manifest.json

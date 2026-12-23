@@ -1,0 +1,14 @@
+[package]
+name = "det-contact-bench"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Deterministic Safe Rust contact-simulation & closed-loop PD control micro-benchmark bound to Lean 4 formal proofs and differential oracles."
+
+[lib]
+name = "det_contact_bench"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bench"
+path = "src/bin/bench.rs"
